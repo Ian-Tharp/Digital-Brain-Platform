@@ -13,13 +13,13 @@ fastapi = "^0.115.4"
 uvicorn = "^0.32.0"
 openai = "^1.61.1"
 
-langchain = "^0.3.7"
+langchain = "^0.3.30"
 pydantic = "^2.9.2"
 pytest = "^8.3.3"
 magicmock = "^0.3"
 langchain-openai = "^0.2.12"
-python-dotenv = "^1.0.1"
-langsmith = "^0.2.3"
+python-dotenv = "^1.2.5"
+langsmith = "^0.8.18"
 langchain-postgres = "^0.0.12"
 mcp = {extras = ["cli"], version = "^1.2.1"}
 
